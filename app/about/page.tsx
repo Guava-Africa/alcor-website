@@ -16,7 +16,7 @@ const values = [
 export default function About() {
   return (
     <main>
-      <DetailIntro label="About ALCOR" title="One team from booking to delivery." image="/alcor-fleet.webp" alt="Branded ALCOR fleet truck shown from the front and side">
+      <DetailIntro label="About ALCOR" title="One team from booking to delivery." image="/alcor-branded-truck.webp" alt="Branded ALCOR fleet truck shown from the front and side">
         <p>Africapaciti Logistics Corporation is part of the Africapaciti group. Our mission is to deliver safe, reliable and cost-effective transport that helps our clients grow.</p>
       </DetailIntro>
       <section className="section wrap chairman" aria-labelledby="chairman-title">

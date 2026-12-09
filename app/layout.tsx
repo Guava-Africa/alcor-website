@@ -6,7 +6,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "ALCOR | Road Freight, Distribution & Fleet Services",
   description: "Africapaciti Logistics Corporation provides road freight, scheduled distribution and dedicated fleet services.",
-  icons: { icon: "/alcor-mark.webp" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

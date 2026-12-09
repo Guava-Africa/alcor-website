@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Link from "next/link";
 import HeroVideo from "./components/hero-video";
 import { fleetStandards, services, steps } from "./company";
@@ -36,7 +36,7 @@ export default function Home() {
       <section className="about" id="about">
         <div className="wrap section about-grid">
           <div className="fleet-photo">
-            <Image src="/alcor-fleet.webp" alt="White ALCOR truck with navy and orange fleet livery" fill sizes="(max-width: 800px) 100vw, 50vw" />
+            <Image src="/alcor-branded-truck.webp" alt="White ALCOR truck with navy and orange fleet livery" fill sizes="(max-width: 800px) 100vw, 50vw" />
           </div>
           <div>
             <p className="eyebrow">About ALCOR</p>
